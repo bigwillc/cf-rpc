@@ -182,6 +182,7 @@ public class CFInvocationHandler implements InvocationHandler {
     private InstanceMeta getHalfOpenInstance() {
         // Limit the number of concurrent half-open checks
         if (currentHalfOpenChecks.get() >= maxConcurrentHalfOpenChecks) {
+            log.debug(" ===> currentHalfOpenChecks reached: {}", currentHalfOpenChecks.get());
             return null;
         }
 

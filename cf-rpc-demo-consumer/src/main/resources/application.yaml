@@ -5,7 +5,7 @@ cfrpc:
   zkServer: localhost:2181
   zkRoot: cfrpc
   # protocol: http, netty
-  protocol: netty
+  protocol: http
 
 app:
   id: app1
@@ -17,5 +17,5 @@ app:
 
 logging:
   level:
-    root: error
-    com.bigwillc: warn
+    root: info
+    com.bigwillc: debug

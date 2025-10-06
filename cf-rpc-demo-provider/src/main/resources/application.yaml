@@ -5,7 +5,7 @@ cfrpc:
   zkServer: localhost:2181
   zkRoot: cfrpc
   # protocol: http，netty模式使用
-  protocol: netty
+  protocol: http
   #  netty模式使用，http 方式无需配置netty.port
   netty:
     port: 8090
@@ -18,5 +18,5 @@ app:
 
 logging:
   level:
-    root: error
-    com.bigwillc: warn
+    root: info
+    com.bigwillc: debug
